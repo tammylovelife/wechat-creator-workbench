@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "sentAt": 1795894980075,
+      "topic": "MAGI-2 登顶全球榜单后的第三方实测：短剧作者该拿哪类镜头验证它值不值",
+      "headline": "MAGI-2 登顶之后被实测了一轮：我按短剧最难的三个镜头排了个试用顺序",
+      "sourceTitle": "闭源守擂，开源掀桌？我们实测了登顶全球的MAGI-2",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82VjhDS1ZmQ2VnSW5kc2ZLXzVqUVExNUVoWW1GbjZub1B1NHBkT1J1OGV3RV9RTkJhWFhrSWdIdjJ0RmhtQWZLaVlCNEZ2dkd0eGhUS2ZaeURRa1BVdERRYw?oc=5"
+    },
+    {
       "sentAt": 1795812727434,
       "topic": "用 Hugging Face Diffusers 在本地跑 NVIDIA Cosmos 3 做视频生成，普通创作者该先跑哪类镜头",
       "headline": "Cosmos 3 能在本地 Diffusers 里跑了：我先拿短剧的空镜和转场试了一轮",
@@ -125,20 +132,6 @@
       "headline": "片头和主题曲能不能在网页里剪完：我把短剧这一段单独试了一遍",
       "sourceTitle": "做完MV不用再开剪映：苏诺之音上线网页端AI视频剪辑",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1raUNvektOSGRPMW9BcjZUdHFrT2dNcFdNTVRpNVZoS3VSdTFiM1BIVktVd3dzQXRUdzVfMWJNVzhucWNwRzVfcUhCOWw?oc=5"
-    },
-    {
-      "sentAt": 1794678430509,
-      "topic": "Seedance 2.5 与 FLUX 3 Video 的“22 倍”宣称被第三方逐条审视，短剧作者该怎么读这类跑分",
-      "headline": "“22 倍”到底快在哪：我拿短剧里最常见的几类镜头，对着这个宣称逐条核对",
-      "sourceTitle": "Seedance 2.5 与 FLUX 3 Video：对“22 倍”这一宣称的审视",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95SHRES2ZnTWRmZExfM0s4QVJkUlVZemw2dHlwMmhMQnRIbkxXSXVlb2VDcnBmZXN2bld3SVRnMXYwSmExbU93QnhhMXYwbTNNdWd4OGstLWQ3cmd4T2RHcVROSDhvcDhtYmVCaFRHYlJTaTA?oc=5"
-    },
-    {
-      "sentAt": 1794678430509,
-      "topic": "Seedance 模型调用渠道实测：稳定路子与不稳定路子的差别，短剧批量出片前该先验哪几项",
-      "headline": "同一个 Seedance，换个渠道结果差多少：短剧放量前我先跑一轮小样",
-      "sourceTitle": "Seedance模型调用渠道实测：这几个稳定路子别错过",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pYzlxX0FCVlVjOTVrRGVkRUhYT3BOa3p1R0EwTzFnUTRUTHNfUnc4a3drV2wtZC1wa3g5bE1qd1dIYl82dUJVbmp2bmlqXzNWN2RQOWd4eGQxbHR2RWc?oc=5"
     }
   ]
 }
