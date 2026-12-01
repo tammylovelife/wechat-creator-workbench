@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "sentAt": 1796088436446,
+      "topic": "跳跃视界接入 Seed Audio 1.5 后，短剧配音与音效这一段工作流能省哪几步",
+      "headline": "配音这一段又多了个新入口：Seed Audio 1.5 接进跳跃视界后，我先试的是哪一步",
+      "sourceTitle": "跳跃视界宣布全球首发接入Seed Audio 1.5，升级音频创作工作流",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1fSHZFUHlXeGlsbVBodmdhT2tYYU84NFdqOGRwVkx4endScUZNS0psTmNYaklwYUNROWh1S1NMOHF5TXAxRVlyZEw5UjE?oc=5"
+    },
+    {
       "sentAt": 1795982874334,
       "topic": "可灵 4.0 对上 MiniMax H3：短剧里哪类镜头该换模型、哪类别折腾",
       "headline": "可灵4.0和MiniMax H3同题测了一轮：短剧这三类镜头，我打算分开用",
