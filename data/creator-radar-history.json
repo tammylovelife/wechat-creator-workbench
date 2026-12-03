@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "sentAt": 1796309074763,
+      "topic": "在手机上把一条 AI 短剧片段走完：LibTV APP 实测能替掉哪几道桌面工序",
+      "headline": "手机上也能做短剧了？我拿 LibTV 把三段工序各试了一遍",
+      "sourceTitle": "在手机上做 AI 视频，LibTV APP 真让我玩爽了",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBrc3pmZzdTVndMNUV4OVltbkF5ZjF2eExFVjY2eVdJaGV5X29uYmgzeFdFN1JtbUFJcGFzNTJpdnZNdm9FQ1dzT2FlczU?oc=5"
+    },
+    {
+      "sentAt": 1796309074763,
+      "topic": "“一个镜头卡3天”卡在哪：AI 剧集角色一致性与长镜头的工序拆解",
+      "headline": "一个镜头卡三天：我把卡点拆成三步，看自己卡在哪一环",
+      "sourceTitle": "一个镜头卡3天？AI剧集最痛的点终于被解决了｜深度",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yWGNuNUZQQmgzZnhrT0hfR0E4Tl9URUczWVlYQ0hTdnljamd3c09GeFpILUxKZElIWVFaZUlPd3pZOFFPQ205UVlNcFJ5cGtFbS1yQUl3WXR3VGhNUHVkRg?oc=5"
+    },
+    {
       "sentAt": 1796207096007,
       "topic": "用磐镭 YO2 495 在本地跑 BF16 全精度 AI 视频，显存焦虑到底缓解到哪一步",
       "headline": "本地全精度跑视频不再爆显存：我按短剧三段工序试了这台机器",
@@ -153,27 +167,6 @@
       "headline": "4K 实测里细节惊艳，但短剧这三类镜头我仍会回退",
       "sourceTitle": "这这这居然是AI拍的？即梦Seedance 2.5 4K上手实测，细节惊艳",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9rOGd2TnBUSTc4elBFV0FZLUlNeUVsb1BwaEo1N2tjQjJSbFJ6THFtUzIwZTlMcVBHbkZ4alFFTENudGF2cmxWdg?oc=5"
-    },
-    {
-      "sentAt": 1795032628317,
-      "topic": "Seedance 2.5 的 4K 生产线对短剧出片流程意味着什么：哪些镜头终于可以直出、哪些仍要回退",
-      "headline": "Seedance 2.5 有了 4K 生产线：短剧里哪几类镜头，我终于可以不再放大",
-      "sourceTitle": "即梦 Seedance 2.5 大升级，AI 视频生成终于有了自己的 4K 生产线",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE44c0NGR1RtSGRrWGRiaHEwNTgwMGxKcUZCcUJraFItLVpQZGFITWlQUF9qNVhQNXhvME5STWlHdkZYaUE?oc=5"
-    },
-    {
-      "sentAt": 1795032628317,
-      "topic": "苏诺之音把多轨剪辑台搬进浏览器：短剧素材整理与粗剪能不能不开剪映",
-      "headline": "多轨剪辑台搬进浏览器了：短剧那堆素材，我先不开剪映试了一轮",
-      "sourceTitle": "把多轨剪辑台搬进浏览器：实测苏诺之音AI视频剪辑功能",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRWXpjUTFDSDRldWpmRF9Za0ZuVU5RYnJGb2Jrd24yQjQtM1ZMTTNIT1BiUTM3SWpjMU8wcWNJbGVzdWI0MmgxeFU0ejNTdUVaUFpEd0UtUUc?oc=5"
-    },
-    {
-      "sentAt": 1795032628317,
-      "topic": "做完 MV 不用再开剪映：网页端 AI 剪辑对短剧片头、主题曲环节的实际用处",
-      "headline": "片头和主题曲能不能在网页里剪完：我把短剧这一段单独试了一遍",
-      "sourceTitle": "做完MV不用再开剪映：苏诺之音上线网页端AI视频剪辑",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1raUNvektOSGRPMW9BcjZUdHFrT2dNcFdNTVRpNVZoS3VSdTFiM1BIVktVd3dzQXRUdzVfMWJNVzhucWNwRzVfcUhCOWw?oc=5"
     }
   ]
 }
