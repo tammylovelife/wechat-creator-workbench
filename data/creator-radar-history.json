@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "sentAt": 1796587398932,
+      "topic": "Google Flow 内测新版 Agent：全屏对话式做长视频，对短剧作者意味着哪几道工序被合并",
+      "headline": "谷歌 Flow 开始用对话做长视频：短剧里哪几道工序可能被并掉",
+      "sourceTitle": "谷歌Google Flow内测新版Agent，主打全屏对话与长视频创作",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52NWNfRnBDalcyS3d6dE54aC1ZZml5d1lCUFF1NkxvRDBBbWViQnpvQ3Q3NXlWZzl3NXdRbDk5SjBXV1RiVExGcXN0TmU2dXNiVWU4LUtB?oc=5"
+    },
+    {
+      "sentAt": 1796587398932,
+      "topic": "Huashu Design 3.5 实测：低成本视觉工具能不能顶短剧的设定图与分镜草图",
+      "headline": "Huashu Design 3.5 实测：设定图和分镜草图，它能替我画到哪一步",
+      "sourceTitle": "Huashu Design 3.5 实测：审美好，成本低，是最全面的 AI 视觉工具么？",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TY1lrVm1RdU95Q0ZlTTdiX2RJcmNtWGV1bzQ3S1ZEN0NRY1c0RndDS2cxOXdrM0dhbWwtcFVsWjYwdFdwVXdudkRHYzA1Tm9UbE5PejdhaE1CRU1rUFJreEprQVRpdnM5Nm9jSTJnNGhCLTZSRDh2M0RR?oc=5"
+    },
+    {
       "sentAt": 1796501031184,
       "topic": "3GB 显存本地跑 MiniMax H3 有声视频：普通创作者的第一条本地出片路径",
       "headline": "3GB显存也能本地出有声视频：我拿一段对白镜头试了h3-ncnn-vulkan",
