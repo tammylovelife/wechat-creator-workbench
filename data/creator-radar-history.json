@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "sentAt": 1796771863181,
+      "topic": "“活人感”数字人实测：对白镜头里口型、微表情和接话节奏到底差在哪",
+      "headline": "跟“雷神”聊完育儿经：这种活人感数字人，短剧里哪类对白镜头能直接用",
+      "sourceTitle": "首发实测：最有「活人感」的数字人来了，复联 5 上映前，我跟「雷神索尔」聊了聊育儿经",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE14ZEhUYi1vd1l6Z0F5Y3NTYi1RelN6RWFDSkFfWUFWdGt5ZzZJLTk0Qnc3cGIyU1dtbk1hUzU0VWVRd3M?oc=5"
+    },
+    {
+      "sentAt": 1796771863181,
+      "topic": "HappyWan 进 LibTV 后“按秒改片”这个新操作，短剧返工流程能省哪几步",
+      "headline": "45秒一镜到底之后：HappyWan 的“按秒改片”，能不能救回短剧里那几秒废镜头",
+      "sourceTitle": "LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBZYmlZXzQ0cTZob2RxbHJEOF9KdnNSVkp0YVQ2Z2dpWnBTdUkzajBnMGxOdmY2MDZGM1VsdGREN2N2Qm8?oc=5"
+    },
+    {
       "sentAt": 1796693631739,
       "topic": "阿里 HappyWan 45 秒一次直出，短剧里哪类长镜头段落终于不用硬切、成本又压到哪一档",
       "headline": "45 秒一次直出、每秒三毛：短剧里哪几段长镜头，我打算先交给 HappyWan",
@@ -160,34 +174,6 @@
       "headline": "30 秒长镜头一次生成：短剧里哪一段终于可以不硬切了",
       "sourceTitle": "视频模型黑马杀到全球第一，30秒长镜头一次生成，价格打到Seedance 1/10",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95UnhBcUdwcWlNOV9uWnM5YXNwTHB0Sl9lcVdBX0hGUUVyZEVGd2R5VXdlTnFSa3NEdTVORDVPekluai1FSWFNeExkeWVSdw?oc=5"
-    },
-    {
-      "sentAt": 1795557913082,
-      "topic": "腾讯云漫剧产线宣称“日产1300集、成本降至5%”，普通创作者能抄走哪几道工序",
-      "headline": "日产1300集、成本降到5%：这套漫剧流水线里，我一个人能抄走哪几步",
-      "sourceTitle": "腾讯云全栈AIGC方案：漫剧日产1300集，成本降至5%",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RanVPSFVWZm5tVGNSTWpEc3haYV9yRnVVU3c3WDZVNWk2bW1yTzhiN2FHNFAyRkg4QWgzZ0RBTURneUdyajVsOThmM29NNFlJSUJvTmhld2hQeHBOaEdJ?oc=5"
-    },
-    {
-      "sentAt": 1795557913082,
-      "topic": "从文生图到音画同步：漫剧产线里“口型和配音对齐”这一步到底怎么排工序",
-      "headline": "先配音还是先出画面：短剧口型对不齐，问题多半出在工序顺序上",
-      "sourceTitle": "腾讯云AIGC漫剧生产全栈方案：从文生图到音画同步",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiQ0YtUVRITmU5RzlRMmtmZTNyY3Q0bGdzV0ZSYUhoaVRTOV9QUl92SnhhODRvdW5MQmdNVnV0SkpCUHM5dkxPUnRLZzYyZ2dEeDhXV09lMVRLZWwyRjZr?oc=5"
-    },
-    {
-      "sentAt": 1795557913082,
-      "topic": "ComfyUI 部署方案对比：算力、调度、持久化三项，本地跑视频工作流该先看哪个",
-      "headline": "本地跑 ComfyUI 总在重来：算力、调度、持久化，我按视频抽卡场景排了个优先级",
-      "sourceTitle": "ComfyUI部署方案深度对比：算力、调度与持久化三要素",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1veGpwREtSLVlGcUVjLUtrR01GaHZpVVdheGZqcUZFZjczNkVZNmVoOXB5UmZ5T3FnalJIUmw2VENfaWJ2VnFGMWtNMjdUN1hqYXkxZWhvc1dHQTVFVDhn?oc=5"
-    },
-    {
-      "sentAt": 1795557913082,
-      "topic": "本地内容生产线把 ComfyUI、TTS、OCR 和图生视频串起来，短剧哪一段适合放本地",
-      "headline": "把配音和设定图搬回自己电脑：短剧里这两段，我打算先不花钱",
-      "sourceTitle": "本地AI内容生产线：ComfyUI、TTS、OCR与图生视频部署指南",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82Nnc5bjI0dFZKcS13SHlPZV9vRkVZcGxjU28zcDlUNTl5U1Y0bU90NGlQNlZuU0JiWlRzcFgxOE1iVWhUeHNUWjVnVW82T0loNS1Mcm1qNUU4ZU1TNE9r?oc=5"
     }
   ]
 }
