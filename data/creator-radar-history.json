@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "sentAt": 1796693631739,
+      "topic": "阿里 HappyWan 45 秒一次直出，短剧里哪类长镜头段落终于不用硬切、成本又压到哪一档",
+      "headline": "45 秒一次直出、每秒三毛：短剧里哪几段长镜头，我打算先交给 HappyWan",
+      "sourceTitle": "阿里发布视频大模型HappyWan：全球首次支持45秒视频一次性直出！最低价0.3元/秒",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKNEtaaVBvemh1a1JNT1ZobUNCTzViUG5xQ0FQYllYUXRGOUg2LWdkT1hZWmpMOVRCT3ZCMXd1YmxHQjVOTjFNUTVJSWdXVzdGVXlrWTFTcnc?oc=5"
+    },
+    {
+      "sentAt": 1796693631739,
+      "topic": "实测阿里 HappyWan 的“大片感”到底来自哪几道工序，普通短剧作者能抄走哪一步",
+      "headline": "都说 HappyWan 有大片感：我把它拆成三步，看自己缺的是哪一步",
+      "sourceTitle": "实测阿里 HappyWan，我终于体会到了 AI 拍大片的快乐",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1uZEg5WHdqZnlzV3Y2d0VrakFHREZxTXVBUEdyVzBHUDZiSVdIeWNUYkw1eE9ZSmVKYUY0WXFGQ3dPRkk?oc=5"
+    },
+    {
       "sentAt": 1796587398932,
       "topic": "Google Flow 内测新版 Agent：全屏对话式做长视频，对短剧作者意味着哪几道工序被合并",
       "headline": "谷歌 Flow 开始用对话做长视频：短剧里哪几道工序可能被并掉",
@@ -174,13 +188,6 @@
       "headline": "把配音和设定图搬回自己电脑：短剧里这两段，我打算先不花钱",
       "sourceTitle": "本地AI内容生产线：ComfyUI、TTS、OCR与图生视频部署指南",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82Nnc5bjI0dFZKcS13SHlPZV9vRkVZcGxjU28zcDlUNTl5U1Y0bU90NGlQNlZuU0JiWlRzcFgxOE1iVWhUeHNUWjVnVW82T0loNS1Mcm1qNUU4ZU1TNE9r?oc=5"
-    },
-    {
-      "sentAt": 1795476933635,
-      "topic": "可灵 4.0 上线后，短剧里哪几类镜头值得先换过去试",
-      "headline": "可灵 4.0 上线了：我拿旧分镜里的三类镜头，先换过去试了一轮",
-      "sourceTitle": "可灵4.0已经上线，快手能否靠AI视频打开第二增长曲线？-证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4UXcyNC1Cc3BfY00wSkpqNmhEMl9VTE5jNExPUXNnRS1Kbjd2c1NkNnhYYVh0eDlDTk9Hbi1FLUNsa2tfM1YwSTB1UVNtMS0wblFScmRvTHVzd2Z2c1E?oc=5"
     }
   ]
 }
