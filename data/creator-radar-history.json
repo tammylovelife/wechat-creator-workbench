@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "sentAt": 1796870295454,
+      "topic": "Nano Banana 3 把生图带进“图层时代”，对短剧设定图与分镜草图意味着什么",
+      "headline": "图层化之后，角色设定图能少重画几遍：我拿 Nano Banana 3 试了一轮",
+      "sourceTitle": "实测Nano Banana3：质感不如ChatGPT，却把AI生图带入“图层时代”",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nZ0RwTVJIVG1DTkRSMjdYTm1JbExQRGk2RldWRkN3Tjc0S2tZZmJBSE9EbWh6V01zZHZybDN4MWxyaUVwQWMzS20zSDJ2bF9xdTFhS2lB?oc=5"
+    },
+    {
+      "sentAt": 1796870295454,
+      "topic": "MAGI-2 最长 30 秒且原生同步声音，短剧里哪类带对白镜头可以少走一道配音",
+      "headline": "30 秒带原生声音：MAGI-2 出来后，我先拿哪类对白镜头去试",
+      "sourceTitle": "Sand.ai 推出 MAGI-2：最长生成 30 秒视频，原生同步声音",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUUhKek1ibVI5RzZ2YWhHbTdaUVNSZE9nY2xaenNzc0Q4bUlhbTVpQ2h1bThIdDVBUG1hdkJ6OXZuRG9mMDhycGxncEpMRWFjbkdtVmV3QkZKVHVQVkVuR2JYdG1HOUZGeXNaQUpTWUJrWGRfZVhRMko5aTlTWjB4a2VIaUd3V25GYnBJ?oc=5"
+    },
+    {
+      "sentAt": 1796870295454,
+      "topic": "角色动作一致性工具横评里，普通作者真正该看的是哪一项指标",
+      "headline": "都说能锁住角色不变脸：我只看转身和遮挡这两个镜头",
+      "sourceTitle": "AI短剧镜头人物动作一致性控制工具横评：谁能锁定角色不“变脸”？",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiOE9BRk5oZHcwcWZJMjRHX2lFRzJLUDcyWFlkSExkSms5X0tPOU5vNHFIQ05DbTIyTTlGU2ZJRDN2WkJOLVVncHhRUzB6SkdfRTl3T2dDNThFcXlZbUlDcktRTzR4VXBaLVVMMXA2NkE?oc=5"
+    },
+    {
       "sentAt": 1796771863181,
       "topic": "“活人感”数字人实测：对白镜头里口型、微表情和接话节奏到底差在哪",
       "headline": "跟“雷神”聊完育儿经：这种活人感数字人，短剧里哪类对白镜头能直接用",
@@ -153,27 +174,6 @@
       "headline": "开源了一条短剧流水线：我按自己的工序，拆了拆哪几段真能用上",
       "sourceTitle": "Toonflow：开源Electron架构的AI短剧工业化流水线",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0ySno0bU1TYlpOanlVRmJ6eEdva3laVVZ1R3JHN1MzVTVSX1JWb3BUSHQ3dkdLRENYVVNKempiVVZ0c1BzaXNMeDRaNHBYV2RwZjhCRGdkOVZ5bURDUHRn?oc=5"
-    },
-    {
-      "sentAt": 1795641669425,
-      "topic": "开源 MAGI-2 宣称对标 Seedance 2.5、价格十分之一，短剧作者该拿哪类镜头先试",
-      "headline": "开源 MAGI-2 说只要十分之一价钱：我拿旧分镜里最贵的三类镜头先试了一遍",
-      "sourceTitle": "ZPedia｜Sand.ai宣布开源 MAGI-2：Seedance 2.5 级别的生成能力，十分之一的价格",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb1dtdEpMVDZKY0dNUWJtN1ZPQXh4WktZQW9Ba3p2ajNMRlVtd1RjcHJzdXQtMm9uSmdubWpzUlFtN2x4aFIyNzNuX0xrMjlrMEY2SjBKQUhRaUYwVFV3RUtUX3ZZZEFRSmhHemlTOU5XMThlVkxBNnNlOGEzN1c3TXFKV2h1T1JTemx4ag?oc=5"
-    },
-    {
-      "sentAt": 1795641669425,
-      "topic": "MAGI-2 的“50 毫秒级精准控镜”对短剧分镜意味着什么",
-      "headline": "50 毫秒控镜听着玄：放到短剧分镜里，它到底管的是哪几件事",
-      "sourceTitle": "AI日报：MAGI-2携50毫秒级精准控镜震撼发布；百度开源文心5.5 Flash Preview；混元开源Hy4 flash GGUF 量化权重",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wQ2NSUjhfRHZUWDNpSlZZTDdhY1ZkdDhuSU55aVhoaGY1QlhWWDBrZXVVcHlvaUhRSlFBVDgxWkxxb0Z1Y1NOU1FtOURZYWM?oc=5"
-    },
-    {
-      "sentAt": 1795641669425,
-      "topic": "30 秒长镜头一次生成，短剧里长镜头段落能不能不再硬切",
-      "headline": "30 秒长镜头一次生成：短剧里哪一段终于可以不硬切了",
-      "sourceTitle": "视频模型黑马杀到全球第一，30秒长镜头一次生成，价格打到Seedance 1/10",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95UnhBcUdwcWlNOV9uWnM5YXNwTHB0Sl9lcVdBX0hGUUVyZEVGd2R5VXdlTnFSa3NEdTVORDVPekluai1FSWFNeExkeWVSdw?oc=5"
     }
   ]
 }
