@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "sentAt": 1796967125567,
+      "topic": "Nano Banana 3 分图层修图，对短剧角色设定图与分镜草图的返工意味着什么",
+      "headline": "AI修图终于能分图层了：我拿一张角色设定图试了只改一层",
+      "sourceTitle": "Nano Banana 3 上手实测：出图质感差一口气，AI 修图终于能分图层了",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHYWExWmpJYXJ5Z3BncHlJeGN3S1NaZndTTjlNamN6OU9oZEZqelpOeHhpYkhlRXA5YnJSbkxtN1kyQkpvLUlTY1BJRQ?oc=5"
+    },
+    {
+      "sentAt": 1796967125567,
+      "topic": "RunningHub 2.0 把“AI全能剧组”做成什么形态，普通作者能接哪几段工序",
+      "headline": "号称AI全能剧组：RunningHub 2.0 我先看它把哪几道工序串起来了",
+      "sourceTitle": "中国队造出AI全能剧组！RunningHub 2.0来了",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON0hmb053Uzd0T3drakN1TWg3OVZMU0FLaHhVZ054dnFiX19fcEdfLVFsUDJwUkU2NFFZNUsxMW1jVmFWcTRMMUdRel9xR0k4emZ6cnB5YTgxdXpQWWExUFBKVmlTX0g1aGpja1pxZHBpbl8wOEhoMExnM2pqNFZlTXk2NmQ4MGEy?oc=5"
+    },
+    {
+      "sentAt": 1796967125567,
+      "topic": "万兴剧厂接入 HappyWan 后，“多模态参考”对短剧角色一致性是新入口吗",
+      "headline": "HappyWan 进了万兴剧厂：多模态参考这一步，能不能少重画角色",
+      "sourceTitle": "万兴剧厂首批接入HappyWan模型长镜头生成与多模态参考能力双升级_滚动新闻",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VaDBucFRKZHY0YTNsTzFGTUVaRmN1Znh3cTd1ckZxbkY5M1lXS2pjc2RkbTlZNHp0bGlGZk9CdTVESUdrbkpDd1hUSGFRT3JmX1pzMUxBN2ExajQxYmU2TnpoMVA?oc=5"
+    },
+    {
       "sentAt": 1796870295454,
       "topic": "Nano Banana 3 把生图带进“图层时代”，对短剧设定图与分镜草图意味着什么",
       "headline": "图层化之后，角色设定图能少重画几遍：我拿 Nano Banana 3 试了一轮",
@@ -160,20 +181,6 @@
       "headline": "丢个故事就出 15 分钟短片：我拆了拆它到底替人干了哪几步",
       "sourceTitle": "丢个故事就行！直出15分钟AI短片，家里二舅也能上手",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5faXBqYmlBZWFSaUgxS3ZGNXU3RDV2ekNrYzFzc1BQeTFxVEFCcldxQmRFM0g4Q3loTlZFV1lEZHoySlB6ZnAtWQ?oc=5"
-    },
-    {
-      "sentAt": 1795727275142,
-      "topic": "万兴剧厂接入 Seedance 2.5 flash 后，短剧作者多了一个什么档位的出片渠道",
-      "headline": "Seedance 2.5 flash 又多了一个入口：短剧里哪类镜头我打算先从这里出",
-      "sourceTitle": "万兴科技旗下万兴剧厂接入Seedance 2.5 flash、GPT Image 2.6 助力AI影视制作提速降本_滚动新闻",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtb3BCeUlodVNsMGV6UFNsM056T1BiWS12MUNlbFlUaG1CNTZWVXV3NHBlcFRWWUtnUk14cnl0V0RVVTk4enpBMmExWjV1bXdqa3JvNHdDWEtaTGtHV0VSZkdWY3c?oc=5"
-    },
-    {
-      "sentAt": 1795727275142,
-      "topic": "Toonflow 这条开源 Electron 短剧流水线，一个人能拆出哪几段自己用",
-      "headline": "开源了一条短剧流水线：我按自己的工序，拆了拆哪几段真能用上",
-      "sourceTitle": "Toonflow：开源Electron架构的AI短剧工业化流水线",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0ySno0bU1TYlpOanlVRmJ6eEdva3laVVZ1R3JHN1MzVTVSX1JWb3BUSHQ3dkdLRENYVVNKempiVVZ0c1BzaXNMeDRaNHBYV2RwZjhCRGdkOVZ5bURDUHRn?oc=5"
     }
   ]
 }
