@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "sentAt": 1797053264711,
+      "topic": "GPT-6.3 原生理解音视频，对短剧作者“审片与拆片”这道工序意味着什么",
+      "headline": "能“看懂”视频的模型来了：我打算先让它替我拉一遍片",
+      "sourceTitle": "GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1jNVkwVVFVeEFmaG1kQ3lvempoa1VNdmpoWkxVZXVzcEV0OVpvMVRtU3RZT1Zja2lUaEhLTUswd1RTZVF3Tkw3Zw?oc=5"
+    },
+    {
+      "sentAt": 1797053264711,
+      "topic": "GPT-6.3 Astra 的“自主工作一整天”，在短剧流水线里能接哪一段重复劳动",
+      "headline": "让它自己干一整天：短剧里最枯燥的那段活，我先交出去试试",
+      "sourceTitle": "OpenAI发布GPT-6.3 Astra 首次原生理解音视频- AI 人工智能",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oT2d6QkZaNzI5azNNTE82YkJnSHlqR00yZGg3akxrOEhkUDJiMF9wbGp3aXdhNmkzNFdLREtFQkU3SWl4dHNudVU2Vk9ZUTVvQXhpMG8wZGtISWpvY05udA?oc=5"
+    },
+    {
       "sentAt": 1796967125567,
       "topic": "Nano Banana 3 分图层修图，对短剧角色设定图与分镜草图的返工意味着什么",
       "headline": "AI修图终于能分图层了：我拿一张角色设定图试了只改一层",
@@ -167,20 +181,6 @@
       "headline": "MAGI-2 登顶之后被实测了一轮：我按短剧最难的三个镜头排了个试用顺序",
       "sourceTitle": "闭源守擂，开源掀桌？我们实测了登顶全球的MAGI-2",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82VjhDS1ZmQ2VnSW5kc2ZLXzVqUVExNUVoWW1GbjZub1B1NHBkT1J1OGV3RV9RTkJhWFhrSWdIdjJ0RmhtQWZLaVlCNEZ2dkd0eGhUS2ZaeURRa1BVdERRYw?oc=5"
-    },
-    {
-      "sentAt": 1795812727434,
-      "topic": "用 Hugging Face Diffusers 在本地跑 NVIDIA Cosmos 3 做视频生成，普通创作者该先跑哪类镜头",
-      "headline": "Cosmos 3 能在本地 Diffusers 里跑了：我先拿短剧的空镜和转场试了一轮",
-      "sourceTitle": "在本地AI设备上使用Hugging Face Diffusers运行NVIDIA Cosmos 3教程-AI基础设施",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9STTd4M0p6WUJWQ2psMGM5dzBYVnpZS291eVFwY1ZqU3JvNjcwZjIxYlNBaGxpQ3NCVjY2MXRoUGZoSGNTRU5hS2lQRVdHTHJLVkVsaVlQczFLUWlXVFY4RXBSdEJlNVZBVGo1RzFQT0dmdw?oc=5"
-    },
-    {
-      "sentAt": 1795812727434,
-      "topic": "“丢个故事直出 15 分钟 AI 短片”这类端到端工具，普通创作者能信到哪一步",
-      "headline": "丢个故事就出 15 分钟短片：我拆了拆它到底替人干了哪几步",
-      "sourceTitle": "丢个故事就行！直出15分钟AI短片，家里二舅也能上手",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5faXBqYmlBZWFSaUgxS3ZGNXU3RDV2ekNrYzFzc1BQeTFxVEFCcldxQmRFM0g4Q3loTlZFV1lEZHoySlB6ZnAtWQ?oc=5"
     }
   ]
 }
