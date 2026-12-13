@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "sentAt": 1797134625102,
+      "topic": "OiiOii 短剧工作室 2.0 实测：它“懂镜头语言”到底懂在哪几层，普通作者能省掉哪道分镜工序",
+      "headline": "号称懂镜头语言了：OiiOii 短剧工作室 2.0 我先拿一场戏试它怎么分镜",
+      "sourceTitle": "精品剧制作效率提升10倍！实测OiiOii短剧工作室2.0，AI也懂镜头语言了？",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVXk5OGdNenVBOER4MmRtbzY0TTdldUtFSjY0OHBkWldscWs1QXZPSjZMVk5HQmVGMkZpdmdIWWxsNjRUWFl0YkdJRDJHUzZsLVBtMFpuS2w3a0lZYzl2cEtkUGZFZUNXTUdHRG0yd0trSDJSWWYyUThqaUpjWVJFWXduUWFQY2NKeTFhWg?oc=5"
+    },
+    {
+      "sentAt": 1797134625102,
+      "topic": "即梦 AI 访谈里“视频像文字一样被编辑”这个提法，对短剧返工流程意味着哪几道工序会被改写",
+      "headline": "视频能不能像文字一样改：我把一条对白镜头的返工步骤，对着即梦的说法数了一遍",
+      "sourceTitle": "对话即梦 AI：500 天后，视频能像文字一样被编辑吗？",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1nTVk2aWxvX0IzUVFMV1hRbTNvU1JHdVRrUnZ1cU12TU9QeW9OUUdweWEtbDEwVW10WmhOSW9wUlNGWE0xQ0txV0tua2M?oc=5"
+    },
+    {
       "sentAt": 1797053264711,
       "topic": "GPT-6.3 原生理解音视频，对短剧作者“审片与拆片”这道工序意味着什么",
       "headline": "能“看懂”视频的模型来了：我打算先让它替我拉一遍片",
@@ -174,13 +188,6 @@
       "headline": "爆款之后团队反而缩了：技术红利贬值，个人作者该守哪道工序",
       "sourceTitle": "AI漫剧公司壹横壹竖爆款后裁员：百人团队缩至30余人，技术红利快速贬值",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GdDZobTNZZG9ZeHNrNlBjbFZfQjFJUlk5U2tRT1RmTW52NWMyNURoUGNwTW1KdzJrVGxYTkNLbEJOY3BNRDNubmt4RHdOUEZaQThDdg?oc=5"
-    },
-    {
-      "sentAt": 1795894980075,
-      "topic": "MAGI-2 登顶全球榜单后的第三方实测：短剧作者该拿哪类镜头验证它值不值",
-      "headline": "MAGI-2 登顶之后被实测了一轮：我按短剧最难的三个镜头排了个试用顺序",
-      "sourceTitle": "闭源守擂，开源掀桌？我们实测了登顶全球的MAGI-2",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82VjhDS1ZmQ2VnSW5kc2ZLXzVqUVExNUVoWW1GbjZub1B1NHBkT1J1OGV3RV9RTkJhWFhrSWdIdjJ0RmhtQWZLaVlCNEZ2dkd0eGhUS2ZaeURRa1BVdERRYw?oc=5"
     }
   ]
 }
