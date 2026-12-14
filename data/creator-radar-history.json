@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "sentAt": 1797218972509,
+      "topic": "HyperFrames 用 HTML 渲染做“确定性视频生成”，对短剧里反复重出的固定镜头意味着什么",
+      "headline": "每次重出都不一样：HyperFrames 这种“确定性视频”，能救回短剧里哪几类固定镜头",
+      "sourceTitle": "HyperFrames：用HTML渲染实现确定性视频生成，为AI Agent打造可控视频流水线",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FUVdoYzVwY2xNcDFTU0h3ZFE0VzNvQ3hHdGhIUFVpOGJWTFdmODRuTGdsRHlvZmZVMndSVUszYjB4ZTlGaXhPYzV4SlVDeS05V3lwYjdISUctMEFIQ3Jj?oc=5"
+    },
+    {
+      "sentAt": 1797218972509,
+      "topic": "阿里新视频模型价格打到 Seedance2.5 三成，短剧单集成本能压到哪一档",
+      "headline": "价格打到三成：我把一集短剧的分镜条数乘了一遍，看成本能省在哪",
+      "sourceTitle": "中国蓝观察丨阿里盯上AI短剧市场，新模型价格打到Seedance2.5三成",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GcVVWTFJVSVJpTVRkUFpSbkdCNEZzMWhibFp3TlkxaldocHhIN0ZQb2h6WlZid29XS25PZU83UVJmd19SVWl2RWhBb09WSzg?oc=5"
+    },
+    {
       "sentAt": 1797134625102,
       "topic": "OiiOii 短剧工作室 2.0 实测：它“懂镜头语言”到底懂在哪几层，普通作者能省掉哪道分镜工序",
       "headline": "号称懂镜头语言了：OiiOii 短剧工作室 2.0 我先拿一场戏试它怎么分镜",
@@ -167,27 +181,6 @@
       "headline": "配音这一段又多了个新入口：Seed Audio 1.5 接进跳跃视界后，我先试的是哪一步",
       "sourceTitle": "跳跃视界宣布全球首发接入Seed Audio 1.5，升级音频创作工作流",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1fSHZFUHlXeGlsbVBodmdhT2tYYU84NFdqOGRwVkx4endScUZNS0psTmNYaklwYUNROWh1S1NMOHF5TXAxRVlyZEw5UjE?oc=5"
-    },
-    {
-      "sentAt": 1795982874334,
-      "topic": "可灵 4.0 对上 MiniMax H3：短剧里哪类镜头该换模型、哪类别折腾",
-      "headline": "可灵4.0和MiniMax H3同题测了一轮：短剧这三类镜头，我打算分开用",
-      "sourceTitle": "可灵4.0与MiniMax H3：同题测试各有领先项",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS3dMRGtBYlowUXBOZmQtZld6XzFObGRKSTdLVzFJLS0wX2JiekZ3aFBFeWp4S3RYMmUyaWh5ODJHcHpzeEotRW5FeklJMkdYVDFKdk11TXJIamQ4QXNJaDdHX0NxODB0NTlpVzYyMnFTTl96aG95QXQ5WmdMN193dW12clRXOFpLcUR1d2VNOXA5SHRS?oc=5"
-    },
-    {
-      "sentAt": 1795982874334,
-      "topic": "22 万部 AI 短剧之后，普通创作者该把力气从“出片速度”挪到哪",
-      "headline": "22万部之后，拼的已经不是出片速度：我打算把时间挪到这三步",
-      "sourceTitle": "22万部AI短剧之后，行业拼的已经不是生成速度",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzQlk3UzFPU3UteFEwNnU2WFVCVGhIYU1mdHVJMmpIUmwzQmlDVTVnd2U1N3JROWFVbGIyLWVmWDhST0lnU0EwOVU3X0dzaWc4?oc=5"
-    },
-    {
-      "sentAt": 1795982874334,
-      "topic": "百人团队缩到30人：AI 漫剧技术红利贬值，个人作者该守住哪道工序",
-      "headline": "爆款之后团队反而缩了：技术红利贬值，个人作者该守哪道工序",
-      "sourceTitle": "AI漫剧公司壹横壹竖爆款后裁员：百人团队缩至30余人，技术红利快速贬值",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GdDZobTNZZG9ZeHNrNlBjbFZfQjFJUlk5U2tRT1RmTW52NWMyNURoUGNwTW1KdzJrVGxYTkNLbEJOY3BNRDNubmt4RHdOUEZaQThDdg?oc=5"
     }
   ]
 }
