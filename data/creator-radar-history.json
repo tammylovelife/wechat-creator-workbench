@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "sentAt": 1797454417032,
+      "topic": "Kling 4.5 Preview 在 LibTV 首发，短剧里哪类镜头值得先切到新版本试",
+      "headline": "可灵 4.5 Preview 首发在 LibTV：我拿上次那条打斗镜头重跑了一遍",
+      "sourceTitle": "Kling4.5 Preview领衔、双模型同日首发，LibTV成厂商触达专业用户的主阵地",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPZTE2enh4M0laOFpobHJKbnhnTGxSSVFQYzhmdU9IQmVwOTdNNWRKdi1zU1g2SzdXeWNpU0dmdTM3U2x0aVNwNTlaNlhEa3RW?oc=5"
+    },
+    {
       "sentAt": 1797399749112,
       "topic": "可灵 Preview 把 45 秒一镜到底和高难度打斗戏做到 SOTA，短剧里哪类长镜头段落终于可以不用硬切",
       "headline": "45秒一镜到底还能打：可灵这个 Preview，我先拿一场打斗戏试它能不能不切",
@@ -195,20 +202,6 @@
       "headline": "一个镜头卡三天：我把卡点拆成三步，看自己卡在哪一环",
       "sourceTitle": "一个镜头卡3天？AI剧集最痛的点终于被解决了｜深度",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yWGNuNUZQQmgzZnhrT0hfR0E4Tl9URUczWVlYQ0hTdnljamd3c09GeFpILUxKZElIWVFaZUlPd3pZOFFPQ205UVlNcFJ5cGtFbS1yQUl3WXR3VGhNUHVkRg?oc=5"
-    },
-    {
-      "sentAt": 1796207096007,
-      "topic": "用磐镭 YO2 495 在本地跑 BF16 全精度 AI 视频，显存焦虑到底缓解到哪一步",
-      "headline": "本地全精度跑视频不再爆显存：我按短剧三段工序试了这台机器",
-      "sourceTitle": "磐镭 YO2 495 体验：本地强跑 BF16 全精度AI视频，治好显存焦虑",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUjdIMkxURC1DSzR0NDNtUUFCdDNuREh3blVWTW5hOHFyNFUzZmJVUDdoYkt3LXBNbUlId0RPWTBIYXM2WlZfa2hmYkpkZXdJYW5DZTdaYkw0SEVmSlF2clBMcmFEQ21hWXo0ZnE5TE5mVEF4dWljdWZvOWFseXZxcmdRY2hLWUZ6?oc=5"
-    },
-    {
-      "sentAt": 1796207096007,
-      "topic": "即梦把《丑狐》的画布拆开给所有人看，普通作者能从中抄走哪几层分镜结构",
-      "headline": "《丑狐》的画布被拆开了：我照着它改了自己的分镜表",
-      "sourceTitle": "不用再逐帧拉片《丑狐》了，即梦把画布拆给所有人看",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91aUNQdmRlemd3dVU0WWJMTmh3eS1PU01aVmhOVU1JZE1KejJqNmxjTjBlRkh0ODRHWHFla3VWWWZMUHBwYVdyMGR4TG5KblNqcmI2ejJTWTNCNmdSRWJvTg?oc=5"
     }
   ]
 }
