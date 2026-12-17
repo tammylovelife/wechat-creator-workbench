@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "sentAt": 1797529584641,
+      "topic": "Meta 突发发布 Muse Video 2 并登顶 Arena 视频榜，普通短剧作者该拿哪类镜头去验证它是不是真强",
+      "headline": "登顶 Arena 的 Muse Video 2：我拿上次那条打斗镜头重跑了一遍",
+      "sourceTitle": "Meta突发发布Muse Video 2与Muse Image 2 强势登顶Arena视频榜单第一",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41M2RwTUhJdk9qelRFXzQ0REY3bXZjZDhTNkhydHcweldpMWhGOWhReENRTzJVcExaclEyQ2JoYm9qc3c3azZHNW9IMW5mZWg1RDVF?oc=5"
+    },
+    {
+      "sentAt": 1797529584641,
+      "topic": "AutoHedge：ComfyUI 里基于蜂群智能的 Agent 工作流容错调度器，长流程跑到一半报错时能不能自动接上",
+      "headline": "ComfyUI 跑到一半报错：AutoHedge 这个容错调度器，能不能替我把流程接上",
+      "sourceTitle": "AutoHedge：ComfyUI中基于蜂群智能的AI Agent工作流容错调度器",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tUzBhTWhBUzgweWxlRkJOTWF4bjhsVTJNa1c1QlZhOWFzWU5PRWpxR0duel9LOS1TcW1saEdOMktmenNTQmNXc3JBQzBRNG5lblpobHpXTGFULTFnWEpr?oc=5"
+    },
+    {
       "sentAt": 1797454417032,
       "topic": "Kling 4.5 Preview 在 LibTV 首发，短剧里哪类镜头值得先切到新版本试",
       "headline": "可灵 4.5 Preview 首发在 LibTV：我拿上次那条打斗镜头重跑了一遍",
@@ -188,20 +202,6 @@
       "headline": "转身就换脸：六张图先建个3D底子，这一步到底补上了什么",
       "sourceTitle": "六张图直出3D模型，AI视频转身不换脸了",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xMUVsMi1lNU5BTXpzRnRjX1RWMmlCQkhqS3F0SGNRZ2dsczF6ZW1taUQ5cjl0SElsLVVtdU9ZTkE1SXlwVldEWVcxR3hMTm95Y2owZlVWbW05aTF6OGRDMkhtRzBvUW8?oc=5"
-    },
-    {
-      "sentAt": 1796309074763,
-      "topic": "在手机上把一条 AI 短剧片段走完：LibTV APP 实测能替掉哪几道桌面工序",
-      "headline": "手机上也能做短剧了？我拿 LibTV 把三段工序各试了一遍",
-      "sourceTitle": "在手机上做 AI 视频，LibTV APP 真让我玩爽了",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBrc3pmZzdTVndMNUV4OVltbkF5ZjF2eExFVjY2eVdJaGV5X29uYmgzeFdFN1JtbUFJcGFzNTJpdnZNdm9FQ1dzT2FlczU?oc=5"
-    },
-    {
-      "sentAt": 1796309074763,
-      "topic": "“一个镜头卡3天”卡在哪：AI 剧集角色一致性与长镜头的工序拆解",
-      "headline": "一个镜头卡三天：我把卡点拆成三步，看自己卡在哪一环",
-      "sourceTitle": "一个镜头卡3天？AI剧集最痛的点终于被解决了｜深度",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yWGNuNUZQQmgzZnhrT0hfR0E4Tl9URUczWVlYQ0hTdnljamd3c09GeFpILUxKZElIWVFaZUlPd3pZOFFPQ205UVlNcFJ5cGtFbS1yQUl3WXR3VGhNUHVkRg?oc=5"
     }
   ]
 }
