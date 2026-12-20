@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "sentAt": 1797786012905,
+      "topic": "可灵4.5实测里“动画能力领先、物理细节和抽卡难”这两面，对短剧里哪类镜头意味着要换打法",
+      "headline": "可灵4.5实测出来了：动画强，但这两类镜头我暂时不敢交给它",
+      "sourceTitle": "可灵4.5实测：动画能力领先，物理细节与抽卡难题仍在",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE40SVJLZEhnenMzZUJCcjN4bm9uUWoyZXdRQkxUQVFYQ3NISUM5ZG51TW42MGsyeXpKYm56TDFDTmlFX2J2YlNaQ3lJUjI?oc=5"
+    },
+    {
+      "sentAt": 1797786012905,
+      "topic": "OpenMontage这种“声明式视频合成”思路，对短剧里反复重出的固定镜头意味着什么",
+      "headline": "把视频合成写成配置：OpenMontage这种声明式做法，能救回哪类固定镜头",
+      "sourceTitle": "OpenMontage：声明式视频合成引擎与AI原生工作流实践",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11cG9BRkxBaklXQk5BcmRaYThYYXYybm9HaS1KZF9RZEdCUmJwQUhCeUFTTFZhUm1VZEdrdlEzcDk0aHNreWQ4RmpFRnJ5bzZ2ZXVmTG1kU3NyYWFISDlN?oc=5"
+    },
+    {
       "sentAt": 1797698617749,
       "topic": "GPT-6 Sol 和 Luna 双版本发布：普通创作者该把哪类活交给哪个版本",
       "headline": "GPT-6 分了 Sol 和 Luna 两个版本：我拿同一段分镜脚本，看它们各自擅长哪一步",
@@ -209,13 +223,6 @@
       "headline": "Huashu Design 3.5 实测：设定图和分镜草图，它能替我画到哪一步",
       "sourceTitle": "Huashu Design 3.5 实测：审美好，成本低，是最全面的 AI 视觉工具么？",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TY1lrVm1RdU95Q0ZlTTdiX2RJcmNtWGV1bzQ3S1ZEN0NRY1c0RndDS2cxOXdrM0dhbWwtcFVsWjYwdFdwVXdudkRHYzA1Tm9UbE5PejdhaE1CRU1rUFJreEprQVRpdnM5Nm9jSTJnNGhCLTZSRDh2M0RR?oc=5"
-    },
-    {
-      "sentAt": 1796501031184,
-      "topic": "3GB 显存本地跑 MiniMax H3 有声视频：普通创作者的第一条本地出片路径",
-      "headline": "3GB显存也能本地出有声视频：我拿一段对白镜头试了h3-ncnn-vulkan",
-      "sourceTitle": "3GB 显存跑满血 MiniMax H3？h3-ncnn-vulkan 本地生成有声视频教程",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XLWl0cUlRX2dMX0dXRW8xczRieExiVEdLalNjQWVtY2FpMllnSnlRaGdYTlB6enVGbVlKa3gyUXhEdmd2M20wQXh3aERHTFVBb2NYeGcxa0JBR2dFR2hYXw?oc=5"
     }
   ]
 }
