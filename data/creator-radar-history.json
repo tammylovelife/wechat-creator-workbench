@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "sentAt": 1797886501629,
+      "topic": "即梦 Seedance 2.6 相比 2.5 的肉眼可见升级，对短剧哪类镜头值得先切过去试",
+      "headline": "Seedance 2.6 实测出来了：我拿上次那条镜头重跑，看哪些升级真能省返工",
+      "sourceTitle": "一手实测即梦Seedance 2.6：相比2.5，哪些升级是肉眼可见的？",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WM0pPdS1xYnBzV2hOYVQtR205dFlOdUdjQjY5SEhXWFdrQkMwVUJBWEdzZ09mTHJHTFA3R3FwTUFNYUxjb3BpSUtNVlVuQVJmemNzNEdn?oc=5"
+    },
+    {
       "sentAt": 1797786012905,
       "topic": "可灵4.5实测里“动画能力领先、物理细节和抽卡难”这两面，对短剧里哪类镜头意味着要换打法",
       "headline": "可灵4.5实测出来了：动画强，但这两类镜头我暂时不敢交给它",
@@ -209,20 +216,6 @@
       "headline": "都说 HappyWan 有大片感：我把它拆成三步，看自己缺的是哪一步",
       "sourceTitle": "实测阿里 HappyWan，我终于体会到了 AI 拍大片的快乐",
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1uZEg5WHdqZnlzV3Y2d0VrakFHREZxTXVBUEdyVzBHUDZiSVdIeWNUYkw1eE9ZSmVKYUY0WXFGQ3dPRkk?oc=5"
-    },
-    {
-      "sentAt": 1796587398932,
-      "topic": "Google Flow 内测新版 Agent：全屏对话式做长视频，对短剧作者意味着哪几道工序被合并",
-      "headline": "谷歌 Flow 开始用对话做长视频：短剧里哪几道工序可能被并掉",
-      "sourceTitle": "谷歌Google Flow内测新版Agent，主打全屏对话与长视频创作",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52NWNfRnBDalcyS3d6dE54aC1ZZml5d1lCUFF1NkxvRDBBbWViQnpvQ3Q3NXlWZzl3NXdRbDk5SjBXV1RiVExGcXN0TmU2dXNiVWU4LUtB?oc=5"
-    },
-    {
-      "sentAt": 1796587398932,
-      "topic": "Huashu Design 3.5 实测：低成本视觉工具能不能顶短剧的设定图与分镜草图",
-      "headline": "Huashu Design 3.5 实测：设定图和分镜草图，它能替我画到哪一步",
-      "sourceTitle": "Huashu Design 3.5 实测：审美好，成本低，是最全面的 AI 视觉工具么？",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TY1lrVm1RdU95Q0ZlTTdiX2RJcmNtWGV1bzQ3S1ZEN0NRY1c0RndDS2cxOXdrM0dhbWwtcFVsWjYwdFdwVXdudkRHYzA1Tm9UbE5PejdhaE1CRU1rUFJreEprQVRpdnM5Nm9jSTJnNGhCLTZSRDh2M0RR?oc=5"
     }
   ]
 }
