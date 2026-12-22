@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "sentAt": 1797965771439,
+      "topic": "FastH3 OmniRef 在 ComfyUI 里做多模态参考视频生成：角色一致性这道工序能不能少重画",
+      "headline": "ComfyUI 里多模态参考跑通了：角色一致性这道工序，我先拿两个镜头试它",
+      "sourceTitle": "ComfyUI 多模态参考视频生成：FastH3 OmniRef 工作流实战",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xbGUtdkU5ZVhXX25yd0UxcGVYdGdWckppWkZhUDRFcVdpWFZlMndQZWtKcTFCRUViZDlfN0pQeXJQeV9Uek9zbE9aSFJXNk1xbkF0RG1sMmFhUEZOZW1B?oc=5"
+    },
+    {
+      "sentAt": 1797965771439,
+      "topic": "LatentSync 1.5 接进 ComfyUI 做对口型：短剧对白镜头能不能少走一道后期配音",
+      "headline": "LatentSync 1.5 接进 ComfyUI：一条对白镜头的口型，我今晚自己跑一遍",
+      "sourceTitle": "AI对口型新方案：LatentSync 1.5+ComfyUI部署全攻略",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GbTJJZFRVRWtsY2RCeWhqUUN0aktUbnhVS1lucFRfUXJad19yUkVpM3FSczJRTUU3UXh5ZU1VWGlobVZIeWIzdWI3RnBHYkg0TFd4NEVGejhXNmQ4WWE4?oc=5"
+    },
+    {
       "sentAt": 1797886501629,
       "topic": "即梦 Seedance 2.6 相比 2.5 的肉眼可见升级，对短剧哪类镜头值得先切过去试",
       "headline": "Seedance 2.6 实测出来了：我拿上次那条镜头重跑，看哪些升级真能省返工",
@@ -202,20 +216,6 @@
       "headline": "45秒一镜到底之后：HappyWan 的“按秒改片”，能不能救回短剧里那几秒废镜头",
       "sourceTitle": "LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流",
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBZYmlZXzQ0cTZob2RxbHJEOF9KdnNSVkp0YVQ2Z2dpWnBTdUkzajBnMGxOdmY2MDZGM1VsdGREN2N2Qm8?oc=5"
-    },
-    {
-      "sentAt": 1796693631739,
-      "topic": "阿里 HappyWan 45 秒一次直出，短剧里哪类长镜头段落终于不用硬切、成本又压到哪一档",
-      "headline": "45 秒一次直出、每秒三毛：短剧里哪几段长镜头，我打算先交给 HappyWan",
-      "sourceTitle": "阿里发布视频大模型HappyWan：全球首次支持45秒视频一次性直出！最低价0.3元/秒",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKNEtaaVBvemh1a1JNT1ZobUNCTzViUG5xQ0FQYllYUXRGOUg2LWdkT1hZWmpMOVRCT3ZCMXd1YmxHQjVOTjFNUTVJSWdXVzdGVXlrWTFTcnc?oc=5"
-    },
-    {
-      "sentAt": 1796693631739,
-      "topic": "实测阿里 HappyWan 的“大片感”到底来自哪几道工序，普通短剧作者能抄走哪一步",
-      "headline": "都说 HappyWan 有大片感：我把它拆成三步，看自己缺的是哪一步",
-      "sourceTitle": "实测阿里 HappyWan，我终于体会到了 AI 拍大片的快乐",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1uZEg5WHdqZnlzV3Y2d0VrakFHREZxTXVBUEdyVzBHUDZiSVdIeWNUYkw1eE9ZSmVKYUY0WXFGQ3dPRkk?oc=5"
     }
   ]
 }
