@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "sentAt": 1798223418953,
+      "topic": "可灵、Seedance、HappyWan、PixV 四个视频模型烧万元 Token 横评：短剧里哪类镜头该固定交给谁",
+      "headline": "四个视频模型烧了一万元 Token：我按镜头类型抄了一张选型表",
+      "sourceTitle": "可灵/Seedance/HappyWan/PixV谁是真王？烧光万元Token我把视频模型测爆了",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5DSUozUTZUZVYxNDN2czJTeEtVZWUtX3Z6ZFlrc2RIVV85bmNJQzFWWlRaa3hlYklFVVhkYjlYdndTV0xBTmw1bmFCQl9HZw?oc=5"
+    },
+    {
+      "sentAt": 1798223418953,
+      "topic": "国产模型首次读懂 30 分钟长视频且声音可随意改，对短剧审片与改片意味着什么",
+      "headline": "能读懂 30 分钟长视频还能改声音：整集短剧的返工，我先让它定位到镜头",
+      "sourceTitle": "业内首次！国产AI读懂30分钟长视频，声音随意改，视频创作彻底变天",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE53QUFhaDJTbVg5YUUyMDVJNWNYRDVwMmx0QmxHODNiXzVrWXhPeWxGeDQyM3dRRHBVVVZDWDVDSFBJRDZFWE03Rw?oc=5"
+    },
+    {
       "sentAt": 1797965771439,
       "topic": "FastH3 OmniRef 在 ComfyUI 里做多模态参考视频生成：角色一致性这道工序能不能少重画",
       "headline": "ComfyUI 里多模态参考跑通了：角色一致性这道工序，我先拿两个镜头试它",
@@ -160,27 +174,6 @@
       "headline": "让它自己干一整天：短剧里最枯燥的那段活，我先交出去试试",
       "sourceTitle": "OpenAI发布GPT-6.3 Astra 首次原生理解音视频- AI 人工智能",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oT2d6QkZaNzI5azNNTE82YkJnSHlqR00yZGg3akxrOEhkUDJiMF9wbGp3aXdhNmkzNFdLREtFQkU3SWl4dHNudVU2Vk9ZUTVvQXhpMG8wZGtISWpvY05udA?oc=5"
-    },
-    {
-      "sentAt": 1796967125567,
-      "topic": "Nano Banana 3 分图层修图，对短剧角色设定图与分镜草图的返工意味着什么",
-      "headline": "AI修图终于能分图层了：我拿一张角色设定图试了只改一层",
-      "sourceTitle": "Nano Banana 3 上手实测：出图质感差一口气，AI 修图终于能分图层了",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHYWExWmpJYXJ5Z3BncHlJeGN3S1NaZndTTjlNamN6OU9oZEZqelpOeHhpYkhlRXA5YnJSbkxtN1kyQkpvLUlTY1BJRQ?oc=5"
-    },
-    {
-      "sentAt": 1796967125567,
-      "topic": "RunningHub 2.0 把“AI全能剧组”做成什么形态，普通作者能接哪几段工序",
-      "headline": "号称AI全能剧组：RunningHub 2.0 我先看它把哪几道工序串起来了",
-      "sourceTitle": "中国队造出AI全能剧组！RunningHub 2.0来了",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON0hmb053Uzd0T3drakN1TWg3OVZMU0FLaHhVZ054dnFiX19fcEdfLVFsUDJwUkU2NFFZNUsxMW1jVmFWcTRMMUdRel9xR0k4emZ6cnB5YTgxdXpQWWExUFBKVmlTX0g1aGpja1pxZHBpbl8wOEhoMExnM2pqNFZlTXk2NmQ4MGEy?oc=5"
-    },
-    {
-      "sentAt": 1796967125567,
-      "topic": "万兴剧厂接入 HappyWan 后，“多模态参考”对短剧角色一致性是新入口吗",
-      "headline": "HappyWan 进了万兴剧厂：多模态参考这一步，能不能少重画角色",
-      "sourceTitle": "万兴剧厂首批接入HappyWan模型长镜头生成与多模态参考能力双升级_滚动新闻",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VaDBucFRKZHY0YTNsTzFGTUVaRmN1Znh3cTd1ckZxbkY5M1lXS2pjc2RkbTlZNHp0bGlGZk9CdTVESUdrbkpDd1hUSGFRT3JmX1pzMUxBN2ExajQxYmU2TnpoMVA?oc=5"
     }
   ]
 }
