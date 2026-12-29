@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "sentAt": 1798573472126,
+      "topic": "Seedance 2.6 完整版比 Flash 贵 160%，短剧里哪些镜头值得多花这笔钱",
+      "headline": "Seedance 2.6 完整版贵 160%：我按镜头类型算了一遍，哪些钱其实可以省",
+      "sourceTitle": "Seedance 2.6 实测：完整版比 Flash 贵 160%，但文戏场景 Flash 已够用",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oS3k3cXlFN0ZwdjM2TzFlcTJwX3RUdG9uTHZuaEgzc0ZMWkpTTnRaUlpScWFsdXFPYkgtS1JNNjhROFl5OC1PVHJwZ2tiVGJfMzhDWDd5QUhFZEZBaFhIa1FNaw?oc=5"
+    },
+    {
+      "sentAt": 1798573472126,
+      "topic": "OpenAI 展示的 GPT-Ada 可编辑动画，对短剧里反复改的镜头意味着什么",
+      "headline": "动画能改了，但成本还高：GPT-Ada 这类可编辑动画，短剧里我先拿一条返工镜头试",
+      "sourceTitle": "OpenAI展示ChatGPT声音生成与GPT-Ada可编辑动画能力，AI进入专业后期流程但仍面临高成本",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9meENaYldZOEVla2dEcjFZaXZPT3FtQlBwdDQyUVcydkRqY1hiT0pVTklPS0w0ZkFZTURwU3hpSXJqR242R2ktbUZweWsxWU5MVUNteA?oc=5"
+    },
+    {
       "sentAt": 1798223418953,
       "topic": "可灵、Seedance、HappyWan、PixV 四个视频模型烧万元 Token 横评：短剧里哪类镜头该固定交给谁",
       "headline": "四个视频模型烧了一万元 Token：我按镜头类型抄了一张选型表",
@@ -111,27 +125,6 @@
       "headline": "审片也能先过一遍机器：carl-3d-ppt 新加的音视频审查，我拿一条对白镜头试了",
       "sourceTitle": "carl-3d-ppt 更新加入音视频审查",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV19zaHF4T1dzUTlEbEl1cVgzRUlNNGhGZi05U2dGOTRYUWJhbkI3V0pmTXduNUxTY0dCTnhpZ0tyWEVTZFhpR200S05ySjB1NEt4ZW1LMEFvWG9pUTdDMDdkdmdDc2tKZmF0UjNSMThPLU5JS1RKUm4wM19jM1J2eA?oc=5"
-    },
-    {
-      "sentAt": 1797327913433,
-      "topic": "OiiOii 模型竞技场：把“这个镜头该用哪个视频模型”变成可对比的投票，普通作者怎么用它定自己的默认模型",
-      "headline": "模型太多不知道选哪个：我拿一个镜头在 OiiOii 竞技场里比了一轮",
-      "sourceTitle": "AI 视频模型太多不会选？OiiOii 模型竞技场做了个「大众点评」",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9IeWsyZDJ6Yk44aHBhRDliQUVQd2V1NVpJRHlzRGpRcGU2YU05SXAxZk00bFZ3VXlOR1V6c3hPcUhTOWs?oc=5"
-    },
-    {
-      "sentAt": 1797327913433,
-      "topic": "SenseNova 6.9 Flash 不给素材、纯靠写代码生成动画短片，对短剧里“没有参考图”的镜头意味着什么",
-      "headline": "一张素材都不给：纯写代码拍动画，短剧里哪类镜头能这么干",
-      "sourceTitle": "实测 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出了动画短片",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE10R1QybG9XRXk3MXp0cVdsaUlsYk5saDNXQU5oTHlGM3ZzdEFDTzJ0aUNuWFItSk56SEFTMm1KUEEwOHc?oc=5"
-    },
-    {
-      "sentAt": 1797327913433,
-      "topic": "开源视频编辑器 Cutia 用本地模型做剪辑，普通作者能不能把“素材不出本机”这条线补上",
-      "headline": "剪辑也能全在本地跑：Cutia 这条开源路线，我先试了它替得掉哪几步",
-      "sourceTitle": "AI原生开源视频编辑器Cutia：用本地模型重新定义剪辑私有化",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pZ1FRNnFndmFPSVRjN19Yd0wxVXI4eldubG5YNmxFWjc5cmlFMkoyaFZvMElSQVRRM21qUVRyd2ZfNkFKNWI2RkpuMTNkOXp0Q2xfLWF4MDgxMlNpT053?oc=5"
     }
   ]
 }
