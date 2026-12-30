@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "sentAt": 1798657915358,
+      "topic": "阿里新一代语音模型登顶语音合成榜，短剧对白能不能少走一道真人配音",
+      "headline": "语音合成登顶之后，短剧对白我先拿一段试：能不能少请一次配音",
+      "sourceTitle": "阿里发布新一代语音模型，语音合成登顶全球第一",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWYWRVak5lWllzWGVFWm5TZl9TdllMUEFMYXR6VVl0azF3ZVVlQ2dkWXFKSUZyOWNJakdweWN4X2NBTXFfTm9YYjhTYw?oc=5"
+    },
+    {
+      "sentAt": 1798657915358,
+      "topic": "Lemo-Opuscar 实测：用代码做视频，普通创作者还需要学 Skill 吗",
+      "headline": "用代码做视频还要不要学 Skill：我拿同一段分镜跑了两遍",
+      "sourceTitle": "Lemo-Opuscar实测：2026年末，用代码做视频还需要Skill吗？",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ibDZuTlM1YVhJU0o2ZW13X2htVE05ZkdCRUdDZHJKdTR3bHl2SHZCZjhjdjNnZjM2ZUhZNm1nVjRUOUxaWXFpSmlNdmxCSUEzdUtnRW8zLWdMcm93Wnc?oc=5"
+    },
+    {
       "sentAt": 1798573472126,
       "topic": "Seedance 2.6 完整版比 Flash 贵 160%，短剧里哪些镜头值得多花这笔钱",
       "headline": "Seedance 2.6 完整版贵 160%：我按镜头类型算了一遍，哪些钱其实可以省",
@@ -111,20 +125,6 @@
       "headline": "可灵 4.5 Preview 首发在 LibTV：我拿上次那条打斗镜头重跑了一遍",
       "sourceTitle": "Kling4.5 Preview领衔、双模型同日首发，LibTV成厂商触达专业用户的主阵地",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPZTE2enh4M0laOFpobHJKbnhnTGxSSVFQYzhmdU9IQmVwOTdNNWRKdi1zU1g2SzdXeWNpU0dmdTM3U2x0aVNwNTlaNlhEa3RW?oc=5"
-    },
-    {
-      "sentAt": 1797399749112,
-      "topic": "可灵 Preview 把 45 秒一镜到底和高难度打斗戏做到 SOTA，短剧里哪类长镜头段落终于可以不用硬切",
-      "headline": "45秒一镜到底还能打：可灵这个 Preview，我先拿一场打斗戏试它能不能不切",
-      "sourceTitle": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9LWXQ3U0I4SFdrSi1ZVUxSY3U3bTdhb1RVWFRlMllua1htWmlXY09HLVY1M1JSWmpZYXJOSndmM0JDb2g4bWpLTw?oc=5"
-    },
-    {
-      "sentAt": 1797399749112,
-      "topic": "carl-3d-ppt 更新加入音视频审查，普通作者能不能把“审片”这一步交给它先过一遍",
-      "headline": "审片也能先过一遍机器：carl-3d-ppt 新加的音视频审查，我拿一条对白镜头试了",
-      "sourceTitle": "carl-3d-ppt 更新加入音视频审查",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV19zaHF4T1dzUTlEbEl1cVgzRUlNNGhGZi05U2dGOTRYUWJhbkI3V0pmTXduNUxTY0dCTnhpZ0tyWEVTZFhpR200S05ySjB1NEt4ZW1LMEFvWG9pUTdDMDdkdmdDc2tKZmF0UjNSMThPLU5JS1RKUm4wM19jM1J2eA?oc=5"
     }
   ]
 }
