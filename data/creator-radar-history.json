@@ -1,6 +1,41 @@
 {
   "items": [
     {
+      "sentAt": 1798745951851,
+      "topic": "MAGI-2.5 实测：让 Codex 给 AI 演员“讲戏”，角色表演能不能少靠抽卡",
+      "headline": "让 Codex 给 AI 演员讲戏：MAGI-2.5 这条表演指令，我今晚先试一场对白",
+      "sourceTitle": "实测 MAGI-2.5，我们让 Codex 给 AI 演员讲戏",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBPYWNDajNoTUhOOFNYcnkwbENxcUtpckR0QzhjcEt4ZTM5SHR4R2RDUGcyeGxPNmR2cnRlZi1mdnR5MTJ5TzZEYw?oc=5"
+    },
+    {
+      "sentAt": 1798745951851,
+      "topic": "MAGI-2.5 让 AI 自己当导演拍跨年动画：创意环节能省到哪一步",
+      "headline": "AI 自己当导演拍了部跨年动画：MAGI-2.5 省掉的到底是创意还是返工",
+      "sourceTitle": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1mZThsUEt6TTNHZ0hBZTJaUGp3Q3VhSFk1LXJ4bjJpWEFubGE4REVnSUlMRjhPckZadjJGOFNadE1CR1E?oc=5"
+    },
+    {
+      "sentAt": 1798745951851,
+      "topic": "ComfyUI v0.47.0 实测：智能节点、视频 3D 与显存优化，短剧工作流哪几处能直接受益",
+      "headline": "ComfyUI v0.47.0 升级实测：显存优化和智能节点，短剧工作流先改哪一处",
+      "sourceTitle": "ComfyUI v0.47.0实测：智能节点、视频3D与显存优化",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1a0dsYkJDT0RMWS1mUGlUV0labEJad2N0ek5BdjJaZWlMQzN0SmlLVUdqYTM0MmNRNEtzSUdJc05COFZ0eEtvM0ZpMVdxenJsSDdxTTJsdGU1a3RBekNzVw?oc=5"
+    },
+    {
+      "sentAt": 1798745951851,
+      "topic": "Qwen4 与 WonderClip 的智能体电影工作流：分镜到成片能不能串成一条线",
+      "headline": "智能体电影工作流拆解：Qwen4 加 WonderClip，短剧分镜到镜头能串到哪一步",
+      "sourceTitle": "Qwen4 与 WonderClip：深入解析智能体电影工作流",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqRnVvMzA0SHk5OFpEb3VGQmJ2X0VmZEZjNUVxOVYwa1BhYnRPZHJ6YjVmbWpYRm5zM05VZ0hFcnJnTWo2Q2x4STY0WUxPRWZXRVROVEpvV0NYaXN4ZFZmYnpZODRhRXRrMWNWNVJveHBMaEowaDN3?oc=5"
+    },
+    {
+      "sentAt": 1798745951851,
+      "topic": "YouArt AI Video 加快 Blender 镜头预览：分镜预演能不能少等一轮渲染",
+      "headline": "Blender 镜头预览加速实测：分镜预演这一步，能不能少等一轮渲染",
+      "sourceTitle": "YouArt AI Video 加快 Blender 镜头预览",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZGpjRldiOHFQVWxVVjhwcU5ucjVQbzlZdlIwS2FSRUpjVGxzVmRFbzFCUlhVWEVSRDlYRW1ud0tnZlN1NXlOZk5LUFNnUTZHZ1dCN3RBOXRMSVR4SWljVnBiVEk1d0VVUEZqcFk0a0NLeFR3aTJSVjA4LXJ6S2QzeldOaXc3a2c?oc=5"
+    },
+    {
       "sentAt": 1798657915358,
       "topic": "阿里新一代语音模型登顶语音合成榜，短剧对白能不能少走一道真人配音",
       "headline": "语音合成登顶之后，短剧对白我先拿一段试：能不能少请一次配音",
@@ -104,27 +139,6 @@
       "headline": "火山引擎把 AI 视频做成云产品矩阵：个人作者能接的是哪一段",
       "sourceTitle": "火山引擎发布AI视频云产品矩阵，全面支持Agent时代多模态实时交互",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5bHNxR0liOWlldTBwRDZDMjU1VGdBcHZFV2FGQmpHWlJpdkJoSFh6Q0FFUlBFc05mQi1NLUxzcmp4V29qdHMyWFZpbGVYdzhmXzJCNV93Vm80dlBNRHc?oc=5"
-    },
-    {
-      "sentAt": 1797529584641,
-      "topic": "Meta 突发发布 Muse Video 2 并登顶 Arena 视频榜，普通短剧作者该拿哪类镜头去验证它是不是真强",
-      "headline": "登顶 Arena 的 Muse Video 2：我拿上次那条打斗镜头重跑了一遍",
-      "sourceTitle": "Meta突发发布Muse Video 2与Muse Image 2 强势登顶Arena视频榜单第一",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41M2RwTUhJdk9qelRFXzQ0REY3bXZjZDhTNkhydHcweldpMWhGOWhReENRTzJVcExaclEyQ2JoYm9qc3c3azZHNW9IMW5mZWg1RDVF?oc=5"
-    },
-    {
-      "sentAt": 1797529584641,
-      "topic": "AutoHedge：ComfyUI 里基于蜂群智能的 Agent 工作流容错调度器，长流程跑到一半报错时能不能自动接上",
-      "headline": "ComfyUI 跑到一半报错：AutoHedge 这个容错调度器，能不能替我把流程接上",
-      "sourceTitle": "AutoHedge：ComfyUI中基于蜂群智能的AI Agent工作流容错调度器",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tUzBhTWhBUzgweWxlRkJOTWF4bjhsVTJNa1c1QlZhOWFzWU5PRWpxR0duel9LOS1TcW1saEdOMktmenNTQmNXc3JBQzBRNG5lblpobHpXTGFULTFnWEpr?oc=5"
-    },
-    {
-      "sentAt": 1797454417032,
-      "topic": "Kling 4.5 Preview 在 LibTV 首发，短剧里哪类镜头值得先切到新版本试",
-      "headline": "可灵 4.5 Preview 首发在 LibTV：我拿上次那条打斗镜头重跑了一遍",
-      "sourceTitle": "Kling4.5 Preview领衔、双模型同日首发，LibTV成厂商触达专业用户的主阵地",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPZTE2enh4M0laOFpobHJKbnhnTGxSSVFQYzhmdU9IQmVwOTdNNWRKdi1zU1g2SzdXeWNpU0dmdTM3U2x0aVNwNTlaNlhEa3RW?oc=5"
     }
   ]
 }
